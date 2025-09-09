@@ -1,5 +1,5 @@
 # OCI Credentials
-
+/*
 variable "tenancy_ocid" {
   type        = string
   description = "The OCID of the tenancy"
@@ -19,7 +19,7 @@ variable "private_key_path" {
   type        = string
   description = "Path to the private key used for authentication"
 }
-
+*/
 
 variable "region" {
   type        = string
